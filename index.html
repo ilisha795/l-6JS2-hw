@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initia(l-scale=1.0">
+    <title>somethinggggg</title>
+</head>
+
+<body>
+
+    <p>enter a number and click ok</p>
+    <input id="id" type="number" min="100" max="300" required>
+    <button onclick="myFunction()">ok</button>
+    <p id="result"> </p>
+
+    <script>
+        function myFunction() {
+            var inpobj = document.getElementById("id");
+
+            if (!inpobj.checkValidity()) {
+                document.getElementById("result").innerHTML = inpobj.validationMessage;
+            }
+
+            else {
+                document.getElementById("result").innerHTML = "input is ok";
+            }
+
+        }
+    </script>
+</body>
+
+</html>
